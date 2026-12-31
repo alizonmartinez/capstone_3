@@ -10,4 +10,4 @@ Objectives:
 - A PowerPoint presentation demonstrating your findings and your graphs.
 - A google drive file that has a 10-minute video recording that demonstrates your project and results. Including a link of your Power BI report within your PowerPoint presentation.
 
-Ten-minute presentation link: https://drive.google.com/drive/u/0/folders/1oevI4hLNbwGZlmvXglNY1Q6FXUFs90Vk 
+Ten-minute video presentation link: https://drive.google.com/drive/u/0/folders/1oevI4hLNbwGZlmvXglNY1Q6FXUFs90Vk 
